@@ -1,0 +1,5 @@
+*cache__/
+.venv/
+data/
+private/
+export/

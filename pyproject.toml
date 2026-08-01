@@ -1,0 +1,24 @@
+[project]
+name = "hexoview"
+version = "1.0.0"
+description = "Open Hexoskin EDF recordings, mark events, export CSV"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "panel>=1.4",
+    "bokeh>=3.3",
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "mne>=1.6",
+    "tzdata",          # zoneinfo has no timezone database on Windows without it
+]
+
+[project.scripts]
+hexoview = "hexoview.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["hexoview"]
